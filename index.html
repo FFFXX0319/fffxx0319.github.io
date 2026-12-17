@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yuxuan Fu, master's student at Beijing Institute of Technology. Research interests: large language models, continual learning, and parameter-efficient fine-tuning.">
+  <meta name="author" content="Yuxuan Fu">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://fffxx0319.github.io/">
+  <title>Yuxuan Fu | Academic Homepage</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #222c37;
+      --muted: #546170;
+      --accent: #245681;
+      --line: #e3e8ed;
+      --soft: #f5f8fa;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: #fff; color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      font-size: 16px; line-height: 1.75; 
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { color: #143951; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; border-radius: 2px; }
+    .wrap { max-width: 1080px; width: calc(100% - 96px); margin: 0 auto; }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar .wrap { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .site-name { color: var(--ink); font-size: 19px; font-weight: 650; text-decoration: none; letter-spacing: -.025em; }
+    nav { display: flex; flex-wrap: wrap; gap: 25px; }
+    nav a { color: var(--muted); font-size: 14px; text-decoration: none; }
+    nav a:hover { color: var(--accent); text-decoration: underline; }
+    .layout { display: grid; grid-template-columns: 248px minmax(0, 1fr); gap: 62px; padding-top: 76px; padding-bottom: 76px; min-height: 560px; }
+    aside { padding-right: 30px; border-right: 1px solid var(--line); }
+    h1 { margin: 0 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 39px; font-weight: 500; letter-spacing: -.045em; line-height: 1.15; }
+    .role { color: var(--accent); font-weight: 600; font-size: 15px; margin: 0 0 13px; }
+    .affiliation { color: var(--muted); font-size: 14px; line-height: 1.65; margin: 0; }
+    .affiliation strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 4px; }
+    .contacts { border-top: 1px solid var(--line); margin-top: 25px; padding-top: 20px; display: grid; gap: 12px; }
+    .contact-label { display: block; font-size: 12px; font-weight: 600; color: var(--muted); }
+    .contacts a { font-size: 14px; overflow-wrap: anywhere; text-decoration: none; }
+    .contacts a:hover { text-decoration: underline; }
+    main { min-width: 0; }
+    section { scroll-margin-top: 26px; }
+    section + section { border-top: 1px solid var(--line); padding-top: 30px; margin-top: 32px; }
+    h2 { font-family: Georgia, "Times New Roman", serif; margin: 0 0 17px; line-height: 1.3; font-size: 28px; font-weight: 500; letter-spacing: -.025em; color: var(--ink); }
+    p { margin: 0 0 15px; }
+    p:last-child { margin-bottom: 0; }
+    .interests { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+    .interests li { position: relative; padding-left: 18px; }
+    .interests li::before { content: ""; width: 6px; height: 6px; position: absolute; left: 0; top: 11px; background: var(--accent); border-radius: 50%; }
+    .education { background: var(--soft); border-left: 3px solid var(--accent); padding: 18px 21px; display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+    .education h3 { font-size: 16px; margin: 0 0 3px; font-weight: 650; line-height: 1.5; }
+    .education p { color: var(--muted); font-size: 14px; margin: 0; }
+    .year { color: var(--muted); white-space: nowrap; font-size: 13px; padding-top: 2px; }
+    footer { border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; gap: 16px; color: var(--muted); font-size: 13px; }
+    footer a { text-decoration: none; }
+    .skip { position: absolute; left: 16px; top: -100px; background: white; padding: 8px; z-index: 10; }
+    .skip:focus { top: 8px; }
+    @media (max-width: 800px) {
+      .wrap { width: calc(100% - 48px); }
+      .layout { grid-template-columns: 214px minmax(0, 1fr); gap: 30px; padding-top: 48px; padding-bottom: 48px; }
+      aside { padding-right: 20px; }
+      h1 { font-size: 34px; }
+      .education { flex-direction: column; gap: 8px; }
+    }
+    @media (max-width: 620px) {
+      .wrap { width: calc(100% - 40px); }
+      .topbar .wrap { padding: 16px 0; align-items: flex-start; flex-direction: column; gap: 8px; }
+      nav { gap: 18px; }
+      .layout { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-top: 34px; padding-bottom: 40px; }
+      aside { border-right: 0; border-bottom: 1px solid var(--line); padding: 0 0 26px; }
+      h1 { font-size: 40px; }
+      .contacts { margin-top: 16px; padding-top: 13px; }
+      section + section { margin-top: 26px; padding-top: 24px; }
+      h2 { font-size: 26px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="wrap">
+      <a class="site-name" href="#top">Yuxuan Fu</a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside aria-label="Profile">
+      <h1>Yuxuan Fu</h1>
+      <p class="role">Master's Student</p>
+      <p class="affiliation">
+        <strong>Beijing Institute of Technology</strong>
+        School of Computer Science and Technology
+      </p>
+      <div class="contacts" id="contact">
+        <div>
+          <span class="contact-label">Email</span>
+          <a href="mailto:fuyuxuan@bit.edu.cn">fuyuxuan@bit.edu.cn</a>
+        </div>
+        <div>
+          <span class="contact-label">GitHub</span>
+          <a href="https://github.com/FFFXX0319">@FFFXX0319</a>
+        </div>
+      </div>
+    </aside>
+    <main id="main">
+      <section id="about">
+        <h2>About Me</h2>
+        <p>I am a master's student at the School of Computer Science and Technology, Beijing Institute of Technology (BIT), where I began my graduate studies in 2026.</p>
+        <p>My research interests focus on large language models (LLMs), continual learning, and parameter-efficient fine-tuning. I am particularly interested in how language models can acquire new knowledge while retaining previously learned capabilities, and how efficient adaptation methods can support continual learning.</p>
+      </section>
+      <section id="research">
+        <h2>Research Interests</h2>
+        <ul class="interests">
+          <li>Large Language Models (LLMs)</li>
+          <li>Continual Learning</li>
+          <li>Parameter-Efficient Fine-Tuning (PEFT)</li>
+        </ul>
+      </section>
+      <section id="education">
+        <h2>Education</h2>
+        <div class="education">
+          <div>
+            <h3>Beijing Institute of Technology</h3>
+            <p>Master's Student</p>
+            <p>School of Computer Science and Technology</p>
+          </div>
+          <span class="year">2026 – Present</span>
+        </div>
+      </section>
+      <!-- Add a Publications section here once the papers are publicly shareable.
+           Add the corresponding navigation link at the top of the page. -->
+      <!-- Add a CV link only after a public version of the CV is ready. -->
+    </main>
+  </div>
+  <footer>
+    <div class="wrap">
+      <span>&copy; 2026 Yuxuan Fu</span>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+</body>
+</html>
